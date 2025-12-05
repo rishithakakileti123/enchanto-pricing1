@@ -1,0 +1,17 @@
+streamlit
+pandas
+numpy
+seaborn
+matplotlib
+openpyxl
+
+
+### **Step 3: Host on Streamlit Cloud (Fast & Free)**
+1.  Upload `app.py`, `requirements.txt`, and your Excel file to your **GitHub** repo (replace the old files).
+2.  Go to **[share.streamlit.io](https://share.streamlit.io/)** (Sign up with GitHub).
+3.  Click **"New App"**.
+4.  Select your `enchanto-pricing` repository.
+5.  Select `app.py` as the main file.
+6.  Click **Deploy**.
+
+**Result:** It will give you a clean URL (e.g., `enchanto-pricing.streamlit.app`) that loads instantly for your client.
